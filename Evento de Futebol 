@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campeonato de Futebol Rosa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Campeonato de Futebol Rosa</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Informações Principais</h2>
+            <p><strong>Data:</strong> 21 de dezembro de 2025</p>
+            <p><strong>Local:</strong> Ginásio do Colégio Anchieta</p>
+            <img src="img/feira.jpg" alt="Imagem de jogadores de futebol em campo">
+        </section>
+
+        <section>
+            <h2>Divulgação</h2>
+            <p>Confira o vídeo de divulgação:</p>
+            <a href="https://www.youtube.com/watch?v=dT1A53RM8WE" target="_blank">Assista ao Vídeo Oficial</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Colégio Anchieta. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
